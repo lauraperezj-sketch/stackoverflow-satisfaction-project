@@ -1,5 +1,7 @@
 # ¿Qué hace feliz a un desarrollador? Flexibilidad, experiencia y herramientas de IA
 
+![Ilustración del análisis de satisfacción laboral](blog_header.svg)
+
 ## La pregunta
 
 ¿Qué factores están asociados con una mayor satisfacción laboral entre las personas desarrolladoras? Para responderla, analicé la encuesta de desarrolladores de Stack Overflow. El conjunto de datos contiene respuestas sobre experiencia, rol profesional, modalidad de trabajo, compensación y uso de inteligencia artificial.

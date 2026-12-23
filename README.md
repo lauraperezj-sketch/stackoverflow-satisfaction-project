@@ -15,6 +15,7 @@ El análisis muestra asociaciones, no relaciones causales.
 
 - `stackoverflow_satisfaction_analysis.ipynb`: notebook ejecutable con el proceso CRISP-DM completo: comprensión, limpieza, exploración, modelado, evaluación y predicción.
 - `blog.md`: borrador de la entrada de blog con los hallazgos para una audiencia no técnica.
+- `blog_header.svg`: imagen original de cabecera para la entrada de blog.
 - `results.txt`: conjunto de datos utilizado por el notebook, almacenado con Git LFS.
 - `requirements.txt`: bibliotecas necesarias.
 - `.gitignore`: excluye datos grandes, resultados temporales y archivos generados.

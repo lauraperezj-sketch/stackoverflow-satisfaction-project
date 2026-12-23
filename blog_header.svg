@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Satisfacción laboral de desarrolladores</title>
+  <desc id="desc">Ilustración abstracta de una pantalla con gráficos y una línea ascendente</desc>
+  <defs>
+    <linearGradient id="background" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#102a43"/>
+      <stop offset="1" stop-color="#1f7a8c"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f7fbff"/>
+      <stop offset="1" stop-color="#d9f0f2"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#background)"/>
+  <circle cx="1030" cy="90" r="180" fill="#ffffff" opacity=".08"/>
+  <circle cx="150" cy="580" r="250" fill="#ffffff" opacity=".06"/>
+  <rect x="110" y="115" width="760" height="410" rx="28" fill="url(#panel)"/>
+  <rect x="110" y="115" width="760" height="58" rx="28" fill="#c6e7ea"/>
+  <circle cx="150" cy="144" r="10" fill="#e45756"/>
+  <circle cx="182" cy="144" r="10" fill="#f2cf5b"/>
+  <circle cx="214" cy="144" r="10" fill="#54a24b"/>
+  <path d="M190 430 L310 350 L410 385 L530 265 L645 310 L790 205" fill="none" stroke="#1f7a8c" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M190 430 L310 350 L410 385 L530 265 L645 310 L790 205 L790 455 L190 455 Z" fill="#1f7a8c" opacity=".12"/>
+  <line x1="190" y1="455" x2="790" y2="455" stroke="#8ab8bd" stroke-width="4"/>
+  <line x1="190" y1="220" x2="190" y2="455" stroke="#8ab8bd" stroke-width="4"/>
+  <text x="930" y="290" fill="#ffffff" font-family="Arial, sans-serif" font-size="54" font-weight="700">¿Qué hace feliz</text>
+  <text x="930" y="355" fill="#ffffff" font-family="Arial, sans-serif" font-size="54" font-weight="700">a un desarrollador?</text>
+  <text x="930" y="415" fill="#b9e6e9" font-family="Arial, sans-serif" font-size="27">Datos, flexibilidad e IA</text>
+</svg>
