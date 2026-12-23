@@ -15,17 +15,18 @@ El análisis muestra asociaciones, no relaciones causales.
 
 - `stackoverflow_satisfaction_analysis.ipynb`: notebook ejecutable con el proceso CRISP-DM completo: comprensión, limpieza, exploración, modelado, evaluación y predicción.
 - `blog.md`: borrador de la entrada de blog con los hallazgos para una audiencia no técnica.
+- `results.txt`: conjunto de datos utilizado por el notebook, almacenado con Git LFS.
 - `requirements.txt`: bibliotecas necesarias.
 - `.gitignore`: excluye datos grandes, resultados temporales y archivos generados.
 
 ## Datos
 
-El archivo de la encuesta utilizado es `results.txt`, un CSV exportado de la Stack Overflow Developer Survey. No se incluye en el repositorio porque supera el límite recomendado de GitHub para archivos individuales.
+El archivo de la encuesta utilizado es `results.txt`, un CSV exportado de la Stack Overflow Developer Survey. Se incluye en el repositorio mediante Git LFS porque su tamaño supera el límite normal de GitHub para archivos individuales.
 
 Para ejecutar el notebook:
 
-1. Descarga el archivo CSV de la encuesta de Stack Overflow.
-2. Guárdalo como `results.txt` en la raíz del proyecto, o cambia `DATA_PATH` en la primera celda.
+1. Instala Git LFS y clona el repositorio. El archivo `results.txt` se descargará automáticamente.
+2. Si Git LFS no está instalado, descarga el CSV de la encuesta y guárdalo como `results.txt` en la raíz del proyecto.
 3. Instala las dependencias:
 
    ```bash
@@ -33,8 +34,6 @@ Para ejecutar el notebook:
    ```
 
 4. Ejecuta todas las celdas del notebook.
-
-El notebook también busca automáticamente `C:\Users\UF533570\Downloads\results.txt` cuando se ejecuta en el entorno original de este proyecto.
 
 ## Resultados exploratorios iniciales
 
