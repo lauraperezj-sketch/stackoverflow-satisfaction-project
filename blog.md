@@ -22,6 +22,8 @@ El archivo analizado contiene 49.191 respuestas y 172 variables. La puntuación 
 
 ## Pregunta 1: ¿importa la flexibilidad?
 
+**Hipótesis:** las modalidades con mayor flexibilidad están asociadas con una satisfacción media más alta que el trabajo presencial.
+
 | Modalidad de trabajo | Satisfacción media |
 |---|---:|
 | Muy flexible | 7,43 |
@@ -32,19 +34,31 @@ El archivo analizado contiene 49.191 respuestas y 172 variables. La puntuación 
 
 La diferencia más llamativa aparece entre los trabajos muy flexibles y los presenciales. La flexibilidad puede estar relacionada con una mejor experiencia laboral, aunque también pueden influir el país, el salario, el cargo o el tipo de empresa.
 
+La tabla respalda descriptivamente la hipótesis: la satisfacción media es 7,43 en la modalidad muy flexible frente a 6,99 en la presencial, una diferencia de 0,44 puntos. No demuestra causalidad.
+
 ## Pregunta 2: ¿qué roles declaran mayor satisfacción?
+
+**Hipótesis:** la satisfacción media varía entre roles profesionales y algunos perfiles, como arquitectura de software, presentan valores superiores.
 
 Entre los grupos con suficientes respuestas, los arquitectos de software registran una satisfacción media de **7,54**. Los perfiles full-stack alcanzan **7,20**, mientras que los perfiles back-end llegan a **7,04** y los front-end a **6,98**.
 
 Esto podría reflejar diferencias de autonomía, responsabilidades o experiencia. No significa que un rol sea mejor para todas las personas.
 
+Los valores de la tabla respaldan una diferencia descriptiva entre roles: arquitectura de software supera a back-end en 0,50 puntos. La comparación se limita a grupos con al menos 100 respuestas válidas para evitar conclusiones basadas en muestras pequeñas.
+
 ## Pregunta 3: ¿la inteligencia artificial está relacionada con la satisfacción?
+
+**Hipótesis:** quienes utilizan herramientas de IA diariamente tienen una satisfacción media mayor que quienes no planean utilizarlas.
 
 Las personas que utilizan herramientas de IA diariamente registran una satisfacción media de **7,29**. Quienes indican que no las utilizarán alcanzan **7,14**. La diferencia es pequeña: usar IA no parece explicar por sí solo la satisfacción laboral.
 
 Una interpretación más prudente es que la IA puede formar parte de un entorno de trabajo favorable, pero no sustituye factores como la autonomía, la flexibilidad y la calidad de la organización.
 
+La comparación respalda débilmente la hipótesis: la diferencia es de solo 0,15 puntos. Por tanto, la evidencia contradice una asociación fuerte entre frecuencia de uso de IA y satisfacción.
+
 ## Pregunta 4: ¿podemos predecir una satisfacción alta?
+
+**Hipótesis:** un modelo entrenado con variables de experiencia, modalidad, rol y uso de IA superará a una baseline que siempre predice la clase mayoritaria en datos no vistos.
 
 El notebook entrena un modelo de clasificación para distinguir entre satisfacción alta —8 o más— y satisfacción inferior a 8. Se evalúa con datos que el modelo no ha visto usando:
 
@@ -56,6 +70,8 @@ El notebook entrena un modelo de clasificación para distinguir entre satisfacci
 - ROC-AUC.
 
 En la ejecución realizada, el modelo obtuvo **56,7 % de accuracy**, **57,9 % de precision**, **52,6 % de recall**, **55,1 % de F1** y **0,588 de ROC-AUC**. La baseline que siempre elige la clase más frecuente obtuvo un accuracy del **50,6 %**. El modelo mejora esa referencia, pero su capacidad predictiva es moderada: la satisfacción laboral depende de muchos factores que no están completamente representados en la encuesta.
+
+La tabla de métricas y la matriz de confusión del notebook respaldan la hipótesis de forma moderada: el modelo mejora la accuracy de la baseline en 6,1 puntos porcentuales y su ROC-AUC es superior a 0,5. El recall del 52,6 % muestra que todavía deja sin detectar una parte importante de los casos de satisfacción alta.
 
 ## Un escenario creativo
 
