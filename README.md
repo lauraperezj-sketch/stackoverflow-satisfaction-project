@@ -50,13 +50,17 @@ Estos resultados son descriptivos. El modelo del notebook debe utilizarse para e
 
 Con una división estratificada de entrenamiento y prueba, la regresión logística obtuvo:
 
-- Accuracy: **0,565**
-- Precision: **0,578**
-- Recall: **0,517**
-- F1: **0,546**
-- ROC-AUC: **0,586**
+- Accuracy: **0,567**
+- Precision: **0,579**
+- Recall: **0,526**
+- F1: **0,551**
+- ROC-AUC: **0,588**
 
 La baseline que siempre predice la clase mayoritaria obtuvo un accuracy de **0,506**. El modelo mejora la referencia, aunque su capacidad predictiva sigue siendo moderada.
+
+## Tratamiento de valores faltantes
+
+El notebook cuantifica los valores ausentes antes de limpiarlos. No se eliminan filas globalmente porque la encuesta usa preguntas opcionales y `JobSat` falta en el 45,8 % de las respuestas. Los descriptivos usan respuestas válidas por variable; para el modelo se excluyen únicamente filas sin objetivo. Las variables numéricas se imputan con la mediana aprendida en entrenamiento y las categóricas con la categoría explícita `Missing`, todo dentro de un pipeline para evitar fuga de información. Esta estrategia conserva observaciones sin inventar la satisfacción objetivo, aunque sus posibles efectos se reconocen al interpretar las métricas.
 
 ## Agradecimientos
 

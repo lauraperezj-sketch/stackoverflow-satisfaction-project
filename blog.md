@@ -8,6 +8,14 @@
 
 La encuesta no permite afirmar que un factor cause satisfacción. Sí permite comparar grupos y descubrir patrones interesantes.
 
+## Cómo se trataron los valores faltantes
+
+La ausencia es frecuente en la encuesta porque muchas preguntas son opcionales o dependen de respuestas anteriores. En las variables utilizadas, `JobSat` falta en el 45,8 % de las filas; también faltan `AISelect` en el 31,5 %, `RemoteWork` en el 31,3 %, `WorkExp` en el 12,8 % y `YearsCode` en el 12,5 %. Esta distribución hace que eliminar cualquier fila con al menos un nulo descarte demasiadas respuestas y pueda cambiar la composición de la muestra.
+
+Para las comparaciones descriptivas se usan respuestas válidas para cada variable y se informa el tamaño mínimo de los grupos. No se imputa `JobSat`: una puntuación inventada alteraría directamente las medias y proporciones. En el modelo se excluyen solo las respuestas sin `JobSat`, porque no tienen una etiqueta que predecir. Las variables numéricas (`WorkExp` y `YearsCode`) se imputan con la mediana aprendida exclusivamente en entrenamiento, una opción robusta ante valores extremos. Las variables categóricas ausentes se convierten en la categoría `Missing`, en vez de asignarlas a la moda, para no ocultar el patrón de no respuesta. Todo el tratamiento está dentro de un pipeline para evitar fuga de información.
+
+Esta decisión conserva más observaciones y evita imputar la variable objetivo, pero la categoría `Missing` y la mediana pueden introducir una señal artificial. Por ello, las métricas se interpretan como capacidad predictiva moderada, no como evidencia causal, y se comparan con una baseline.
+
 ## Una fotografía de la comunidad
 
 El archivo analizado contiene 49.191 respuestas y 172 variables. La puntuación de satisfacción laboral más habitual es **8 sobre 10**. Las respuestas más frecuentes corresponden a desarrolladores de 25 a 34 años y a perfiles full-stack.
@@ -47,7 +55,7 @@ El notebook entrena un modelo de clasificación para distinguir entre satisfacci
 - matriz de confusión;
 - ROC-AUC.
 
-En la ejecución realizada, el modelo obtuvo **56,5 % de accuracy**, **57,8 % de precision**, **51,7 % de recall**, **54,6 % de F1** y **0,586 de ROC-AUC**. La baseline que siempre elige la clase más frecuente obtuvo un accuracy del **50,6 %**. El modelo mejora esa referencia, pero su capacidad predictiva es moderada: la satisfacción laboral depende de muchos factores que no están completamente representados en la encuesta.
+En la ejecución realizada, el modelo obtuvo **56,7 % de accuracy**, **57,9 % de precision**, **52,6 % de recall**, **55,1 % de F1** y **0,588 de ROC-AUC**. La baseline que siempre elige la clase más frecuente obtuvo un accuracy del **50,6 %**. El modelo mejora esa referencia, pero su capacidad predictiva es moderada: la satisfacción laboral depende de muchos factores que no están completamente representados en la encuesta.
 
 ## Un escenario creativo
 
