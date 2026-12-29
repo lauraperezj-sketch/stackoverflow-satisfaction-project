@@ -24,6 +24,8 @@ El archivo analizado contiene 49.191 respuestas y 172 variables. La puntuación 
 
 **Hipótesis:** las modalidades con mayor flexibilidad están asociadas con una satisfacción media más alta que el trabajo presencial.
 
+![Distribución de la satisfacción laboral y experiencia](figures/satisfaction-distribution.png)
+
 | Modalidad de trabajo | Satisfacción media |
 |---|---:|
 | Muy flexible | 7,43 |
@@ -39,6 +41,8 @@ La tabla respalda descriptivamente la hipótesis: la satisfacción media es 7,43
 ## Pregunta 2: ¿qué roles declaran mayor satisfacción?
 
 **Hipótesis:** la satisfacción media varía entre roles profesionales y algunos perfiles, como arquitectura de software, presentan valores superiores.
+
+![Satisfacción media por modalidad, rol profesional y uso de IA](figures/satisfaction-by-groups.png)
 
 Entre los grupos con suficientes respuestas, los arquitectos de software registran una satisfacción media de **7,54**. Los perfiles full-stack alcanzan **7,20**, mientras que los perfiles back-end llegan a **7,04** y los front-end a **6,98**.
 
@@ -70,6 +74,8 @@ El notebook entrena un modelo de clasificación para distinguir entre satisfacci
 - ROC-AUC.
 
 En la ejecución realizada, el modelo obtuvo **56,7 % de accuracy**, **57,9 % de precision**, **52,6 % de recall**, **55,1 % de F1** y **0,588 de ROC-AUC**. La baseline que siempre elige la clase más frecuente obtuvo un accuracy del **50,6 %**. El modelo mejora esa referencia, pero su capacidad predictiva es moderada: la satisfacción laboral depende de muchos factores que no están completamente representados en la encuesta.
+
+![Matriz de confusión del modelo de satisfacción](figures/model-confusion-matrix.png)
 
 La tabla de métricas y la matriz de confusión del notebook respaldan la hipótesis de forma moderada: el modelo mejora la accuracy de la baseline en 6,1 puntos porcentuales y su ROC-AUC es superior a 0,5. El recall del 52,6 % muestra que todavía deja sin detectar una parte importante de los casos de satisfacción alta.
 
